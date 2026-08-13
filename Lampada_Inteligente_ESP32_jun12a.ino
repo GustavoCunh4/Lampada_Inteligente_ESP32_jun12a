@@ -353,6 +353,10 @@ void enviarDadosSupabase() {
   }
 
   WiFiClientSecure wifiClient;
+  // setInsecure() pula a validacao do certificado TLS do Supabase.
+  // Aceitavel aqui porque isso e um prototipo de bancada; numa versao
+  // de producao o certo seria fixar a CA raiz com wifiClient.setCACert(...)
+  // em vez de aceitar qualquer certificado do servidor.
   wifiClient.setInsecure();
 
   HttpClient client = HttpClient(wifiClient, SUPABASE_HOST, 443);
