@@ -41,9 +41,7 @@ DHT dht(DHT_PIN, DHT_TYPE);
 const int LIMITE_LDR_ESCURO = 2000;
 
 const float TEMP_MINIMA = 0.0;
-const float TEMP_MAXIMA = 40.0;
-// Para teste deixei 40.0.
-// Se quiser seguir exatamente o enunciado, volte para 25.0.
+const float TEMP_MAXIMA = 25.0;
 
 const unsigned long INTERVALO_SUPABASE = 10000;
 
